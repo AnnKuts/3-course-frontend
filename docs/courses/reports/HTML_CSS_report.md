@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Курс | Build Responsive Real-World Websites with HTML and CSS |
+| Курс | [Build Responsive Real-World Websites with HTML and CSS](https://www.udemy.com/course/design-and-develop-a-killer-website-with-html5-and-css3/) |
 | Автор | Jonas Schmedtmann |
 | Платформа | Udemy |
 | Обсяг | 37,5 годин відео |

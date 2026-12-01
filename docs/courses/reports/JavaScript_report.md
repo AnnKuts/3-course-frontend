@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Курс | The Complete JavaScript Course 2025: From Zero to Expert! |
+| Курс | [The Complete JavaScript Course 2025: From Zero to Expert!](https://www.udemy.com/course/the-complete-javascript-course/) |
 | Автор | Jonas Schmedtmann |
 | Платформа | Udemy |
 | Обсяг | 71 година відео |
