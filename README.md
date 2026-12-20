@@ -25,7 +25,7 @@
 Повна таблиця лабораторних робіт №1–8 із посиланнями на код, демо та звіти: [labs/README.md](labs/README.md).
 
 - Вихідний код: [labs/lab1/](labs/lab1/)–[labs/lab8/](labs/lab8/)
-- Онлайн-демо: [annkuts.github.io/3-course-frontend-2/labs/](https://annkuts.github.io/3-course-frontend-2/labs/)
+- Онлайн-демо: [annkuts.github.io/3-course-frontend/labs/](https://annkuts.github.io/3-course-frontend/labs/)
 - Звіти (DOCX): [labs/reports/](labs/reports/)
 - Індексна сторінка: [labs/index.html](labs/index.html)
 

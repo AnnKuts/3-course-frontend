@@ -9,7 +9,7 @@
 
 Компоненти лежать у `src/components/`.
 
-Онлайн (зібрана версія): https://annkuts.github.io/3-course-frontend-2/labs/lab7/dist/
+Онлайн (зібрана версія): https://annkuts.github.io/3-course-frontend/labs/lab7/dist/
 
 ## Запуск локально
 

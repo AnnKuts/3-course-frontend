@@ -7,4 +7,4 @@
 
 Запуск: відкрити `index.html` у браузері або з кореня репозиторію виконати `python3 -m http.server 8102` і перейти на http://localhost:8102/lab2/.
 
-Онлайн: https://annkuts.github.io/3-course-frontend-2/labs/lab2/
+Онлайн: https://annkuts.github.io/3-course-frontend/labs/lab2/

@@ -11,4 +11,4 @@
 
 Відкрити `index.html` у браузері або з кореня репозиторію запустити `python3 -m http.server 8105` і перейти на http://localhost:8105/lab5/.
 
-Онлайн: https://annkuts.github.io/3-course-frontend-2/labs/lab5/
+Онлайн: https://annkuts.github.io/3-course-frontend/labs/lab5/
